@@ -1,5 +1,11 @@
 # lopputyo-versionhallinta
-Ohjelmointivälineet ja versionhallinta lopputyö
+Ohjelmointivälineet ja versionhallinta lopputyö (VS Code)
+
+Opiskelijan nimi: Viljami Helenius
+Opiskelijanumero:  2607893 
+
+
+
 
 Harjoituksessa lisään tilastoja eri youtube kanavista.
 
@@ -14,9 +20,15 @@ Ratkaisin konfliktin git bashilla ja VS codella.
 
 Tein pull requestin pullrequest tiedostolla ja yhdistin haarat.
 
+
+
 Opin:
 Käyttämään source controllia VS codessa.
+
 Ymmärtämään ja käyttämään git komentoja VS codessa.
+
 Miten merge konflikti toimii ja miten se ratkaistaan.
+
 Miten haarat luodaan, toimivat ja niiden yhdistäminen.
+
 Pull requestin tekeminen ja sen hyväksyminen.
