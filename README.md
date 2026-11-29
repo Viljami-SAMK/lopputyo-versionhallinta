@@ -12,7 +12,7 @@ Tein feature haaran, jossa tein Lähteet kansion ja yhdistin sen main haaraan.
 
 Ratkaisin konfliktin git bashilla ja VS codella.
 
-Tein pull requestin pullrequest tideostolla ja yhdistin haarat.
+Tein pull requestin pullrequest tiedostolla ja yhdistin haarat.
 
 Opin:
 Käyttämään source controllia VS codessa.
